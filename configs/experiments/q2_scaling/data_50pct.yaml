@@ -1,0 +1,5 @@
+experiment_suffix: "data50pct"
+data:
+  subset_pct: 50
+training:
+  warmup_steps: 1200

@@ -1,0 +1,7 @@
+experiment_suffix: "ablation_1head"
+data:
+  subset_pct: 25
+model:
+  nhead: 1
+training:
+  warmup_steps: 800

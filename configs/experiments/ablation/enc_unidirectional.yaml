@@ -1,0 +1,5 @@
+experiment_suffix: "ablation_unidir"
+data:
+  subset_pct: 25
+model:
+  bidirectional: false

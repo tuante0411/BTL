@@ -1,0 +1,6 @@
+experiment_suffix: "ablation_no_warmup"
+data:
+  subset_pct: 25
+training:
+  scheduler: "constant"
+  lr: 0.001

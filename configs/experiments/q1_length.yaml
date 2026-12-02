@@ -1,0 +1,6 @@
+experiment_suffix: "q1_full"
+data:
+  subset_pct: 100
+decoding:
+  method: "beam"
+  beam_size: 3

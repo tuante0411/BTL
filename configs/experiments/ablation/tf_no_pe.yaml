@@ -1,0 +1,7 @@
+experiment_suffix: "ablation_no_pe"
+data:
+  subset_pct: 25
+model:
+  use_positional_encoding: false
+training:
+  warmup_steps: 800

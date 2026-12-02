@@ -1,0 +1,17 @@
+experiment_name: "vanilla_seq2seq"
+model:
+  type: "vanilla_seq2seq"
+  embed_dim: 128
+  hidden_dim: 256
+  num_layers: 1
+  bidirectional: true
+  dropout: 0.2
+  tie_embeddings: true
+
+training:
+  optimizer: "adam"
+  lr: 0.001
+  weight_decay: 0.0
+  scheduler: "plateau"
+  lr_factor: 0.5
+  lr_patience: 2

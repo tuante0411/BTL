@@ -1,0 +1,4 @@
+experiment_suffix: "ablation_greedy"
+decoding:
+  method: "greedy"
+  beam_size: 1

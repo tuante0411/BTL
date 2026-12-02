@@ -1,0 +1,49 @@
+seed: 42
+device: "cpu"
+
+data:
+  dataset_name: "iwslt2017"
+  src_lang: "en"
+  tgt_lang: "de"
+  raw_dir: "data/raw/iwslt2017"
+  processed_dir: "data/processed"
+  tokenizer_dir: "data/tokenizers"
+  subset_pct: 100
+  vocab_size: 8000
+  max_train_len: 80
+  max_len_ratio: 2.5
+  max_tokens_seq: 128
+  max_tokens_per_batch: 3072
+  num_workers: 0
+
+training:
+  epochs: 5
+  patience: 3
+  grad_clip: 1.0
+  label_smoothing: 0.1
+  use_amp: false
+  log_interval: 100
+  val_decode_max_samples: 80
+
+decoding:
+  method: "beam"
+  beam_size: 3
+  length_penalty: 0.6
+  max_decode_len: 100
+
+evaluation:
+  length_buckets:
+    - [1, 10]
+    - [11, 20]
+    - [21, 30]
+    - [31, 40]
+    - [41, 1000]
+  num_heatmap_samples: 3
+  min_heatmap_src_words: 20
+
+outputs:
+  checkpoint_dir: "outputs/checkpoints"
+  log_dir: "outputs/logs"
+  prediction_dir: "outputs/predictions"
+  error_dir: "outputs/error_cases"
+  figure_dir: "outputs/figures"

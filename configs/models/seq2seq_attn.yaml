@@ -1,0 +1,18 @@
+experiment_name: "seq2seq_attn"
+model:
+  type: "seq2seq_attn"
+  embed_dim: 128
+  hidden_dim: 256
+  num_layers: 1
+  bidirectional: true
+  attention_type: "luong"
+  dropout: 0.2
+  tie_embeddings: true
+
+training:
+  optimizer: "adam"
+  lr: 0.001
+  weight_decay: 0.0
+  scheduler: "plateau"
+  lr_factor: 0.5
+  lr_patience: 2

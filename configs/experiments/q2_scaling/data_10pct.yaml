@@ -1,0 +1,6 @@
+experiment_suffix: "data10pct"
+data:
+  subset_pct: 10
+training:
+  epochs: 8
+  warmup_steps: 400
